@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Даниярова Асема — Специалист по ИС и программированию</title>
+  <meta name="description" content="Сайт-визитка специалиста по информационным системам и программированию. Навыки: Xcode, VS Code, 1С, Tilda.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Кнопка темы -->
+  <button id="theme-toggle" class="theme-toggle" aria-label="Переключить тему">🌙</button>
+
+  <!-- ХЕДЕР -->
+  <header class="header">
+    <nav class="nav">
+      <a href="#about">Обо мне</a>
+      <a href="#skills">Навыки</a>
+      <a href="#projects">Проекты</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-avatar">👩🏻</div>
+    <h1>Даниярова Асема</h1>
+    <p class="hero-role">Специалист по информационным системам и программированию</p>
+    <p class="hero-sub">Разрабатываю сайты и приложения</p>
+    <div class="hero-buttons">
+      <a href="#contacts" class="btn btn-primary">Связаться</a>
+      
+    </div>
+  </section>
+
+  <!-- ОБО МНЕ -->
+  <section id="about" class="section reveal">
+    <h2>Обо мне</h2>
+    <p>
+      Привет! Меня зовут Асема, я специалист по информационным системам и программированию.
+      Разрабатываю мобильные приложения на Swift в Xcode, пишу код в VS Code на Python и JavaScript,
+      настраиваю и дорабатываю конфигурации 1С, а также создаю лендинги и сайты на Tilda.
+      Люблю превращать задачи в работающие решения.
+    </p>
+  </section>
+
+  <!-- НАВЫКИ -->
+  <section id="skills" class="section reveal">
+    <h2>Навыки</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-icon">🍎</div>
+        <h3>Xcode</h3>
+        <p>Swift, iOS-приложения, UIKit, SwiftUI</p>
+        <div class="progress"><div class="progress-bar" style="--w:80%"></div></div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">💻</div>
+        <h3>VS Code</h3>
+        <p>JavaScript, HTML/CSS, Git</p>
+        <div class="progress"><div class="progress-bar" style="--w:90%"></div></div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">📊</div>
+        <h3>1С</h3>
+        <p>Конфигурирование, обработки, отчёты</p>
+        <div class="progress"><div class="progress-bar" style="--w:75%"></div></div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🎨</div>
+        <h3>Tilda</h3>
+        <p>Лендинги, Zero Block</p>
+        <div class="progress"><div class="progress-bar" style="--w:85%"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПРОЕКТЫ -->
+  <section id="projects" class="section reveal">
+    <h2>Проекты</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-img">📱</div>
+        <h3>Веб-страница для салона красоты</h3>
+        <p>Разработка веб-страницы с адаптивной версткой и возможностью онлайн записи на услугу</p>
+   
+      </div>
+      <div class="project-card">
+        <div class="project-img">🌐</div>
+        <h3>Приложение "Казино"</h3>
+        <p>Безобидная игра, где ты угадываешь,крутишь.</p>
+   
+      </div>
+      <div class="project-card">
+        <div class="project-img">⚙️</div>
+        <h3>База данных в 1С:Предприятие для ОАО "Спартак"</h3>
+        <p>Разработка обработки для учёта остатков и формирования отчётов.</p>
+  
+      </div>
+    </div>
+  </section>
+
+  <!-- КОНТАКТЫ -->
+  <section id="contacts" class="section reveal">
+    <h2>Контакты</h2>
+    
+      <a href="tel:+79000000000" class="contact-card">
+        <span class="contact-icon">📞</span>
+        <span>+7 900-123-45-67</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ФУТЕР -->
+  <footer class="footer">
+    <p>© <span id="year"></span> Даниярова Асема. Сделано с ❤️ и кодом.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
